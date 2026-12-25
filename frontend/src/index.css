@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #fbf9f5;
+    color: #141522;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Newsreader", Georgia, serif;
+  }
+}
+
+.paper-grid-bg {
+  background-image: radial-gradient(rgba(67, 56, 202, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.glass-nav {
+  background: rgba(251, 249, 245, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}

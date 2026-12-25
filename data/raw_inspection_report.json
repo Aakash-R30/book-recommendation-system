@@ -1,0 +1,107 @@
+{
+  "books": {
+    "rows": 271360,
+    "columns": [
+      "ISBN",
+      "Book-Title",
+      "Book-Author",
+      "Year-Of-Publication",
+      "Publisher",
+      "Image-URL-S",
+      "Image-URL-M",
+      "Image-URL-L"
+    ],
+    "dtypes": {
+      "ISBN": "str",
+      "Book-Title": "str",
+      "Book-Author": "str",
+      "Year-Of-Publication": "str",
+      "Publisher": "str",
+      "Image-URL-S": "str",
+      "Image-URL-M": "str",
+      "Image-URL-L": "str"
+    },
+    "null_counts": {
+      "ISBN": 0,
+      "Book-Title": 0,
+      "Book-Author": 2,
+      "Year-Of-Publication": 0,
+      "Publisher": 2,
+      "Image-URL-S": 0,
+      "Image-URL-M": 0,
+      "Image-URL-L": 3
+    },
+    "duplicate_isbn_count": 0,
+    "duplicate_title_author_count": 20175,
+    "unique_authors": 102022,
+    "unique_publishers": 16807,
+    "non_numeric_years": 3,
+    "year_min_valid": 1806,
+    "year_max_valid": 2026,
+    "year_zero_or_out_of_range": 4631
+  },
+  "ratings": {
+    "rows": 1149780,
+    "columns": [
+      "User-ID",
+      "ISBN",
+      "Book-Rating"
+    ],
+    "dtypes": {
+      "User-ID": "int64",
+      "ISBN": "str",
+      "Book-Rating": "int64"
+    },
+    "null_counts": {
+      "User-ID": 0,
+      "ISBN": 0,
+      "Book-Rating": 0
+    },
+    "duplicate_user_isbn_pairs": 0,
+    "unique_users": 105283,
+    "unique_isbns": 340556,
+    "explicit_count_gt_0": 433671,
+    "implicit_count_eq_0": 716109,
+    "explicit_mean": 7.6011,
+    "rating_value_counts": {
+      "0": 716109,
+      "1": 1770,
+      "2": 2759,
+      "3": 5996,
+      "4": 8904,
+      "5": 50974,
+      "6": 36924,
+      "7": 76457,
+      "8": 103736,
+      "9": 67541,
+      "10": 78610
+    },
+    "isbns_present_in_books_csv": 1031139,
+    "isbns_missing_from_books_csv": 118641
+  },
+  "users": {
+    "rows": 278858,
+    "columns": [
+      "User-ID",
+      "Location",
+      "Age"
+    ],
+    "dtypes": {
+      "User-ID": "int64",
+      "Location": "str",
+      "Age": "float64"
+    },
+    "null_counts": {
+      "User-ID": 0,
+      "Location": 0,
+      "Age": 110762
+    },
+    "duplicate_user_ids": 0,
+    "age_invalid_lt_5_or_gt_110": 978,
+    "users_with_ratings": 105283
+  },
+  "relationship_overlap": {
+    "books_with_any_rating": 270151,
+    "unique_rated_isbns_not_in_books": 70402
+  }
+}

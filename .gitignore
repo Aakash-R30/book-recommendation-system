@@ -1,0 +1,52 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+kaggle.json
+.kaggle/
+
+# Python
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Raw & Processed Dataset / Large Artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+data/*.db
+data/*.sqlite*
+backend/*.db
+backend/*.sqlite*
+*.sqlite
+*.db
+
+# Precomputed large ML binaries & index maps (regenerated reproducibly via scripts/prepare_and_train.py)
+models/*.npz
+models/*.joblib
+models/*.pkl
+models/*.parquet
+models/content_index.json
+models/cf_index.json
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

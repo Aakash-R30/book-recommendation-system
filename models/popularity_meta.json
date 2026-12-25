@@ -1,0 +1,7 @@
+{
+  "global_mean_C": 7.626689,
+  "min_rating_threshold_m": 20.0,
+  "total_explicit_ratings": 383843,
+  "total_implicit_interactions": 647296,
+  "books_with_explicit_ratings": 149717
+}

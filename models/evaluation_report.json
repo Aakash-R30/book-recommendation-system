@@ -1,0 +1,76 @@
+{
+  "methodology": {
+    "split": "Per-user 75% train / 25% test leak-free holdout on users with >=10 explicit ratings",
+    "candidate_pool_size": 10487,
+    "train_explicit_ratings": 376151,
+    "test_explicit_ratings": 7692,
+    "evaluated_ranking_users": 617,
+    "relevance_threshold": "Book-Rating >= 7 (explicit scale 1-10)",
+    "evaluation_duration_sec": 323.87
+  },
+  "rating_prediction": {
+    "evaluated_interactions": 2968,
+    "global_mean_baseline": {
+      "rmse": 1.7488,
+      "mae": 1.4432
+    },
+    "popularity_baseline": {
+      "rmse": 1.6706,
+      "mae": 1.3512
+    },
+    "collaborative_filtering": {
+      "rmse": 1.4595,
+      "mae": 1.1186
+    },
+    "hybrid_engine": {
+      "rmse": 1.4625,
+      "mae": 1.1371
+    }
+  },
+  "ranking_metrics": {
+    "popularity": {
+      "precision_at_5": 0.00746,
+      "recall_at_5": 0.01401,
+      "ndcg_at_5": 0.00994,
+      "precision_at_10": 0.00519,
+      "recall_at_10": 0.01751,
+      "ndcg_at_10": 0.01103,
+      "hit_rate_at_10": 0.04538,
+      "catalog_coverage_at_10": 0.00153,
+      "unique_books_recommended": 16
+    },
+    "content_based": {
+      "precision_at_5": 0.02626,
+      "recall_at_5": 0.03642,
+      "ndcg_at_5": 0.03966,
+      "precision_at_10": 0.02237,
+      "recall_at_10": 0.06368,
+      "ndcg_at_10": 0.04901,
+      "hit_rate_at_10": 0.17828,
+      "catalog_coverage_at_10": 0.30266,
+      "unique_books_recommended": 3174
+    },
+    "collaborative": {
+      "precision_at_5": 0.00486,
+      "recall_at_5": 0.00416,
+      "ndcg_at_5": 0.00538,
+      "precision_at_10": 0.00616,
+      "recall_at_10": 0.01441,
+      "ndcg_at_10": 0.00936,
+      "hit_rate_at_10": 0.05024,
+      "catalog_coverage_at_10": 0.13216,
+      "unique_books_recommended": 1386
+    },
+    "hybrid": {
+      "precision_at_5": 0.01005,
+      "recall_at_5": 0.01394,
+      "ndcg_at_5": 0.01446,
+      "precision_at_10": 0.00956,
+      "recall_at_10": 0.02427,
+      "ndcg_at_10": 0.01826,
+      "hit_rate_at_10": 0.0778,
+      "catalog_coverage_at_10": 0.15276,
+      "unique_books_recommended": 1602
+    }
+  }
+}

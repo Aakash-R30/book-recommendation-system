@@ -1,0 +1,628 @@
+{
+  "dataset_overview": {
+    "total_books": 271045,
+    "unique_authors": 101625,
+    "unique_publishers": 16805,
+    "total_users": 278858,
+    "total_interactions": 1031139,
+    "explicit_ratings": 383843,
+    "implicit_interactions": 647296,
+    "global_explicit_mean": 7.6267,
+    "min_threshold_m": 20,
+    "books_with_explicit_ratings": 149717,
+    "cf_active_books": 10757,
+    "cf_active_users": 12171
+  },
+  "cleaning_summary": {
+    "books": {
+      "raw_books": 271360,
+      "cleaned_books": 271045,
+      "repaired_shifted_rows": 3,
+      "duplicate_isbns_removed": 315,
+      "missing_authors_filled": 2,
+      "missing_publishers_filled": 2,
+      "invalid_years_nullified": 4624
+    },
+    "users": {
+      "raw_users": 278858,
+      "cleaned_users": 278858,
+      "valid_ages": 167108,
+      "null_or_invalid_ages": 111750
+    },
+    "ratings": {
+      "raw_ratings": 1149780,
+      "cleaned_ratings_in_catalog": 1031139,
+      "dropped_orphan_isbn_ratings": 118641,
+      "duplicate_user_isbn_removed": 0,
+      "explicit_ratings": 383843,
+      "implicit_interactions": 647296,
+      "unique_active_users": 92106,
+      "unique_rated_books": 269843
+    }
+  },
+  "rating_distribution": [
+    {
+      "rating": 0,
+      "count": 647296
+    },
+    {
+      "rating": 1,
+      "count": 1481
+    },
+    {
+      "rating": 2,
+      "count": 2375
+    },
+    {
+      "rating": 3,
+      "count": 5119
+    },
+    {
+      "rating": 4,
+      "count": 7617
+    },
+    {
+      "rating": 5,
+      "count": 45355
+    },
+    {
+      "rating": 6,
+      "count": 31687
+    },
+    {
+      "rating": 7,
+      "count": 66402
+    },
+    {
+      "rating": 8,
+      "count": 91804
+    },
+    {
+      "rating": 9,
+      "count": 60778
+    },
+    {
+      "rating": 10,
+      "count": 71225
+    }
+  ],
+  "top_authors": [
+    {
+      "author": "Stephen King",
+      "book_count": 446,
+      "total_explicit_ratings": 4639,
+      "total_interactions": 9934,
+      "avg_weighted_rating": 7.665
+    },
+    {
+      "author": "Nora Roberts",
+      "book_count": 241,
+      "total_explicit_ratings": 2938,
+      "total_interactions": 8320,
+      "avg_weighted_rating": 7.616
+    },
+    {
+      "author": "John Grisham",
+      "book_count": 107,
+      "total_explicit_ratings": 2550,
+      "total_interactions": 5974,
+      "avg_weighted_rating": 7.602
+    },
+    {
+      "author": "James Patterson",
+      "book_count": 82,
+      "total_explicit_ratings": 2387,
+      "total_interactions": 5806,
+      "avg_weighted_rating": 7.64
+    },
+    {
+      "author": "J. K. Rowling",
+      "book_count": 70,
+      "total_explicit_ratings": 1746,
+      "total_interactions": 2903,
+      "avg_weighted_rating": 7.927
+    },
+    {
+      "author": "Mary Higgins Clark",
+      "book_count": 156,
+      "total_explicit_ratings": 1677,
+      "total_interactions": 4689,
+      "avg_weighted_rating": 7.576
+    },
+    {
+      "author": "Janet Evanovich",
+      "book_count": 53,
+      "total_explicit_ratings": 1490,
+      "total_interactions": 3330,
+      "avg_weighted_rating": 7.759
+    },
+    {
+      "author": "Dean R. Koontz",
+      "book_count": 82,
+      "total_explicit_ratings": 1475,
+      "total_interactions": 4270,
+      "avg_weighted_rating": 7.608
+    },
+    {
+      "author": "Anne Rice",
+      "book_count": 95,
+      "total_explicit_ratings": 1245,
+      "total_interactions": 2991,
+      "avg_weighted_rating": 7.535
+    },
+    {
+      "author": "Sue Grafton",
+      "book_count": 67,
+      "total_explicit_ratings": 1235,
+      "total_interactions": 3410,
+      "avg_weighted_rating": 7.644
+    },
+    {
+      "author": "Tom Clancy",
+      "book_count": 128,
+      "total_explicit_ratings": 1223,
+      "total_interactions": 3969,
+      "avg_weighted_rating": 7.548
+    },
+    {
+      "author": "Michael Crichton",
+      "book_count": 71,
+      "total_explicit_ratings": 1147,
+      "total_interactions": 2896,
+      "avg_weighted_rating": 7.584
+    },
+    {
+      "author": "Nicholas Sparks",
+      "book_count": 37,
+      "total_explicit_ratings": 1131,
+      "total_interactions": 2633,
+      "avg_weighted_rating": 7.679
+    },
+    {
+      "author": "JOHN GRISHAM",
+      "book_count": 24,
+      "total_explicit_ratings": 1120,
+      "total_interactions": 2800,
+      "avg_weighted_rating": 7.633
+    },
+    {
+      "author": "Dan Brown",
+      "book_count": 17,
+      "total_explicit_ratings": 1104,
+      "total_interactions": 2225,
+      "avg_weighted_rating": 7.72
+    }
+  ],
+  "top_publishers": [
+    {
+      "publisher": "Ballantine Books",
+      "book_count": 2323,
+      "total_explicit_ratings": 12781,
+      "avg_weighted_rating": 7.619
+    },
+    {
+      "publisher": "Pocket",
+      "book_count": 2274,
+      "total_explicit_ratings": 10567,
+      "avg_weighted_rating": 7.61
+    },
+    {
+      "publisher": "Berkley Publishing Group",
+      "book_count": 1757,
+      "total_explicit_ratings": 9321,
+      "avg_weighted_rating": 7.597
+    },
+    {
+      "publisher": "Warner Books",
+      "book_count": 1668,
+      "total_explicit_ratings": 9032,
+      "avg_weighted_rating": 7.603
+    },
+    {
+      "publisher": "Bantam",
+      "book_count": 1217,
+      "total_explicit_ratings": 7383,
+      "avg_weighted_rating": 7.651
+    },
+    {
+      "publisher": "Bantam Books",
+      "book_count": 1940,
+      "total_explicit_ratings": 7304,
+      "avg_weighted_rating": 7.607
+    },
+    {
+      "publisher": "Penguin Books",
+      "book_count": 1947,
+      "total_explicit_ratings": 7020,
+      "avg_weighted_rating": 7.638
+    },
+    {
+      "publisher": "Signet Book",
+      "book_count": 1332,
+      "total_explicit_ratings": 6775,
+      "avg_weighted_rating": 7.611
+    },
+    {
+      "publisher": "Perennial",
+      "book_count": 906,
+      "total_explicit_ratings": 5775,
+      "avg_weighted_rating": 7.647
+    },
+    {
+      "publisher": "Avon",
+      "book_count": 1185,
+      "total_explicit_ratings": 5565,
+      "avg_weighted_rating": 7.618
+    },
+    {
+      "publisher": "Harlequin",
+      "book_count": 3006,
+      "total_explicit_ratings": 5026,
+      "avg_weighted_rating": 7.592
+    },
+    {
+      "publisher": "Jove Books",
+      "book_count": 882,
+      "total_explicit_ratings": 4880,
+      "avg_weighted_rating": 7.584
+    }
+  ],
+  "top_books": [
+    {
+      "isbn": "0439139597",
+      "title": "Harry Potter and the Goblet of Fire (Book 4)",
+      "author": "J. K. Rowling",
+      "explicit_count": 137,
+      "avg_rating": 9.26,
+      "weighted_rating": 9.054
+    },
+    {
+      "isbn": "0345339738",
+      "title": "The Return of the King (The Lord of the Rings, Part 3)",
+      "author": "J.R.R. TOLKIEN",
+      "explicit_count": 77,
+      "avg_rating": 9.4,
+      "weighted_rating": 9.036
+    },
+    {
+      "isbn": "043935806X",
+      "title": "Harry Potter and the Order of the Phoenix (Book 5)",
+      "author": "J. K. Rowling",
+      "explicit_count": 207,
+      "avg_rating": 9.04,
+      "weighted_rating": 8.914
+    },
+    {
+      "isbn": "0439136369",
+      "title": "Harry Potter and the Prisoner of Azkaban (Book 3)",
+      "author": "J. K. Rowling",
+      "explicit_count": 133,
+      "avg_rating": 9.08,
+      "weighted_rating": 8.892
+    },
+    {
+      "isbn": "059035342X",
+      "title": "Harry Potter and the Sorcerer's Stone (Harry Potter (Paperback))",
+      "author": "J. K. Rowling",
+      "explicit_count": 315,
+      "avg_rating": 8.94,
+      "weighted_rating": 8.858
+    },
+    {
+      "isbn": "0446310786",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "explicit_count": 214,
+      "avg_rating": 8.94,
+      "weighted_rating": 8.831
+    },
+    {
+      "isbn": "0345339711",
+      "title": "The Two Towers (The Lord of the Rings, Part 2)",
+      "author": "J.R.R. TOLKIEN",
+      "explicit_count": 83,
+      "avg_rating": 9.12,
+      "weighted_rating": 8.83
+    },
+    {
+      "isbn": "0439425220",
+      "title": "Harry Potter and the Chamber of Secrets Postcard Book",
+      "author": "J. K. Rowling",
+      "explicit_count": 23,
+      "avg_rating": 9.87,
+      "weighted_rating": 8.826
+    },
+    {
+      "isbn": "0064400557",
+      "title": "Charlotte's Web (Trophy Newbery)",
+      "author": "E. B. White",
+      "explicit_count": 68,
+      "avg_rating": 9.07,
+      "weighted_rating": 8.745
+    },
+    {
+      "isbn": "0439064864",
+      "title": "Harry Potter and the Chamber of Secrets (Book 2)",
+      "author": "J. K. Rowling",
+      "explicit_count": 126,
+      "avg_rating": 8.92,
+      "weighted_rating": 8.743
+    },
+    {
+      "isbn": "0140143505",
+      "title": "84 Charing Cross Road",
+      "author": "Helene Hanff",
+      "explicit_count": 28,
+      "avg_rating": 9.46,
+      "weighted_rating": 8.699
+    },
+    {
+      "isbn": "0836220889",
+      "title": "Calvin and Hobbes",
+      "author": "Bill Watterson",
+      "explicit_count": 24,
+      "avg_rating": 9.58,
+      "weighted_rating": 8.694
+    },
+    {
+      "isbn": "0441172717",
+      "title": "Dune (Remembering Tomorrow)",
+      "author": "Frank Herbert",
+      "explicit_count": 75,
+      "avg_rating": 8.97,
+      "weighted_rating": 8.69
+    },
+    {
+      "isbn": "0060256656",
+      "title": "The Giving Tree",
+      "author": "Shel Silverstein",
+      "explicit_count": 20,
+      "avg_rating": 9.75,
+      "weighted_rating": 8.688
+    },
+    {
+      "isbn": "0345339703",
+      "title": "The Fellowship of the Ring (The Lord of the Rings, Part 1)",
+      "author": "J.R.R. TOLKIEN",
+      "explicit_count": 131,
+      "avg_rating": 8.84,
+      "weighted_rating": 8.679
+    }
+  ],
+  "publication_decades": [
+    {
+      "decade": "1950s",
+      "count": 620
+    },
+    {
+      "decade": "1960s",
+      "count": 1773
+    },
+    {
+      "decade": "1970s",
+      "count": 12764
+    },
+    {
+      "decade": "1980s",
+      "count": 52732
+    },
+    {
+      "decade": "1990s",
+      "count": 125852
+    },
+    {
+      "decade": "2000s",
+      "count": 72378
+    },
+    {
+      "decade": "2010s",
+      "count": 5
+    },
+    {
+      "decade": "2020s",
+      "count": 6
+    }
+  ],
+  "user_activity_buckets": [
+    {
+      "bucket": "1 rating",
+      "users": 39223
+    },
+    {
+      "bucket": "2\u20134 ratings",
+      "users": 16081
+    },
+    {
+      "bucket": "5\u20139 ratings",
+      "users": 6198
+    },
+    {
+      "bucket": "10\u201324 ratings",
+      "users": 3985
+    },
+    {
+      "bucket": "25\u201399 ratings",
+      "users": 2155
+    },
+    {
+      "bucket": "100+ ratings",
+      "users": 449
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "Usa",
+      "users": 139711
+    },
+    {
+      "country": "Canada",
+      "users": 21658
+    },
+    {
+      "country": "United Kingdom",
+      "users": 18538
+    },
+    {
+      "country": "Germany",
+      "users": 17043
+    },
+    {
+      "country": "Spain",
+      "users": 13147
+    },
+    {
+      "country": "Australia",
+      "users": 11784
+    },
+    {
+      "country": "Italy",
+      "users": 11266
+    },
+    {
+      "country": "France",
+      "users": 3455
+    },
+    {
+      "country": "Portugal",
+      "users": 3325
+    },
+    {
+      "country": "New Zealand",
+      "users": 3097
+    }
+  ],
+  "sample_kaggle_users": [
+    {
+      "user_id": 17,
+      "tier": "Casual Reader (4\u20138 ratings)",
+      "explicit_rating_count": 4,
+      "avg_given_rating": 5.25,
+      "sample_liked_books": [
+        "Death in the Clouds (7/10)",
+        "Piercing the Darkness (6/10)",
+        "Bant/Spec.Last of the Breed (5/10)"
+      ]
+    },
+    {
+      "user_id": 99,
+      "tier": "Casual Reader (4\u20138 ratings)",
+      "explicit_rating_count": 5,
+      "avg_given_rating": 7.2,
+      "sample_liked_books": [
+        "Rich Dad, Poor Dad: What the Rich Teach Their Kids About Money--That the Poor and Middle Class Do Not! (10/10)",
+        "Fast Women (8/10)",
+        "Female Intelligence (8/10)"
+      ]
+    },
+    {
+      "user_id": 114,
+      "tier": "Casual Reader (4\u20138 ratings)",
+      "explicit_rating_count": 6,
+      "avg_given_rating": 8.83,
+      "sample_liked_books": [
+        "Angels & Demons (10/10)",
+        "The Alibi (9/10)",
+        "The Beach House (9/10)"
+      ]
+    },
+    {
+      "user_id": 242,
+      "tier": "Active Reader (12\u201325 ratings)",
+      "explicit_rating_count": 3,
+      "avg_given_rating": 9.0,
+      "sample_liked_books": [
+        "The Martian Chronicles (10/10)",
+        "Veronika Deschliesst Zu Sterben / Vernika Decides to Die (9/10)",
+        "Fahrenheit 451 (8/10)"
+      ]
+    },
+    {
+      "user_id": 243,
+      "tier": "Active Reader (12\u201325 ratings)",
+      "explicit_rating_count": 16,
+      "avg_given_rating": 7.5,
+      "sample_liked_books": [
+        "The Bean Trees (10/10)",
+        "Memoirs of a Geisha (10/10)",
+        "The Pilot's Wife : A Novel (9/10)"
+      ]
+    },
+    {
+      "user_id": 388,
+      "tier": "Active Reader (12\u201325 ratings)",
+      "explicit_rating_count": 8,
+      "avg_given_rating": 7.0,
+      "sample_liked_books": [
+        "Cavedweller (10/10)",
+        "The Robber Bride (10/10)",
+        "Lakota Woman (8/10)"
+      ]
+    },
+    {
+      "user_id": 254,
+      "tier": "Avid Reader (40\u2013100 ratings)",
+      "explicit_rating_count": 35,
+      "avg_given_rating": 8.17,
+      "sample_liked_books": [
+        "American Gods (10/10)",
+        "Neverwhere (10/10)",
+        "Smoke and Mirrors: Short Fictions and Illusions (9/10)"
+      ]
+    },
+    {
+      "user_id": 638,
+      "tier": "Avid Reader (40\u2013100 ratings)",
+      "explicit_rating_count": 40,
+      "avg_given_rating": 9.28,
+      "sample_liked_books": [
+        "Blue Heaven (Contemporary American Fiction S.) (10/10)",
+        "Snow Falling on Cedars (10/10)",
+        "The Lovely Bones: A Novel (10/10)"
+      ]
+    },
+    {
+      "user_id": 643,
+      "tier": "Avid Reader (40\u2013100 ratings)",
+      "explicit_rating_count": 10,
+      "avg_given_rating": 7.6,
+      "sample_liked_books": [
+        "Les Fourmis (10/10)",
+        "Bilbo, Le Hobbit (9/10)",
+        "Sacred Clowns (Joe Leaphorn/Jim Chee Novels) (8/10)"
+      ]
+    },
+    {
+      "user_id": 2033,
+      "tier": "Power Critic (120+ ratings)",
+      "explicit_rating_count": 60,
+      "avg_given_rating": 9.1,
+      "sample_liked_books": [
+        "Falling Up (10/10)",
+        "The Giving Tree (10/10)",
+        "A Light in the Attic (10/10)"
+      ]
+    },
+    {
+      "user_id": 2276,
+      "tier": "Power Critic (120+ ratings)",
+      "explicit_rating_count": 65,
+      "avg_given_rating": 8.78,
+      "sample_liked_books": [
+        "The Janson Directive (10/10)",
+        "The Catch Trap (10/10)",
+        "Zombies of the Gene Pool (10/10)"
+      ]
+    },
+    {
+      "user_id": 4017,
+      "tier": "Power Critic (120+ ratings)",
+      "explicit_rating_count": 93,
+      "avg_given_rating": 9.15,
+      "sample_liked_books": [
+        "The Death of Vishnu: A Novel (10/10)",
+        "Little Altars Everywhere (10/10)",
+        "The Bell Jar : A Novel (Perennial Classics) (10/10)"
+      ]
+    }
+  ]
+}
