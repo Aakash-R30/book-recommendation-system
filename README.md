@@ -6,6 +6,15 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Tests](https://img.shields.io/badge/Tests-Pytest%20%26%20Vitest-22c55e)](#11-testing)
+[![Live Frontend](https://img.shields.io/badge/Frontend-Vercel-000000?logo=vercel)](https://bookverse-discovery.vercel.app)
+
+---
+
+## Live Links & Repository
+
+- **GitHub Repository:** https://github.com/Aakash-R30/book-recommendation-system
+- **Live Frontend (Vercel):** https://bookverse-discovery.vercel.app
+- **Backend API Blueprint:** Ready for one-click Docker deployment via [`render.yaml`](render.yaml) (connect `Aakash-R30/book-recommendation-system` on Render and set `VITE_API_BASE_URL` on Vercel).
 
 ---
 
